@@ -1,0 +1,9 @@
+services:
+  silver-salary-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: silver-salary-dashboard
+    ports:
+      - "9527:80"
+    restart: unless-stopped

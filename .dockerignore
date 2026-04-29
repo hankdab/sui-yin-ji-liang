@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+docs
+*.log
+*.tmp
+Thumbs.db
